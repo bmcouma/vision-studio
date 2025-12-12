@@ -1,0 +1,5 @@
+{
+  "name": "Vision Studio",
+  "description": "AI-powered image generation and editing platform. Built with React, TypeScript, and Stable Diffusion.",
+  "requestFramePermissions": []
+}

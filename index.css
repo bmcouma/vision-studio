@@ -1,0 +1,272 @@
+/* Teklini Vision Studio - Brand Color System */
+
+/* Root Variables - Brand Colors */
+:root {
+  /* Teklini Color Palette */
+  --teklini-50: #f0f4f8;
+  --teklini-100: #d9e2ec;
+  --teklini-200: #bcccdc;
+  --teklini-300: #9fb3c8;
+  --teklini-400: #829ab1;
+  --teklini-500: #627d98;
+  --teklini-600: #486581;
+  --teklini-700: #334e68;
+  --teklini-800: #102a43;
+  --teklini-900: #06152a;
+  --teklini-950: #020914;
+
+  /* Brand Colors */
+  --brand-blue: #0F265C;
+  --brand-silver: #A0AAB5;
+  --brand-accent: #2563EB;
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(to right, var(--brand-accent), var(--brand-blue));
+  --gradient-silver: linear-gradient(135deg, #E2E8F0, #94A3B8);
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--teklini-950);
+  color: var(--teklini-50);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Scrollbar - Brand Colors */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--teklini-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--teklini-700);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--teklini-600);
+}
+
+/* Hide scrollbar for specific elements */
+.hide-scrollbar,
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar,
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Glass Panel Effect - Brand Theme */
+.glass-panel {
+  background: rgba(16, 42, 67, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Selection Color - Brand Accent */
+::selection {
+  background-color: rgba(37, 99, 235, 0.3);
+  color: var(--teklini-50);
+}
+
+/* Animations - Smooth Brand Transitions */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-from-left-4 {
+  from {
+    transform: translateX(-1rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-from-right-4 {
+  from {
+    transform: translateX(1rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes zoom-in-95 {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation: fade-in 0.2s ease-in-out;
+}
+
+.fade-in {
+  animation: fade-in 0.2s ease-in-out;
+}
+
+.slide-in-from-left-4 {
+  animation: slide-in-from-left-4 0.5s ease-out;
+}
+
+.slide-in-from-right-4 {
+  animation: slide-in-from-right-4 0.5s ease-out;
+}
+
+.zoom-in-95 {
+  animation: zoom-in-95 0.2s ease-in-out;
+}
+
+/* Reverse Spin for Loading Animation */
+.reverse {
+  animation-direction: reverse;
+}
+
+/* Focus States - Brand Accent */
+input:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+  ring: 1px;
+  ring-color: var(--brand-accent);
+}
+
+/* Button Hover Effects - Brand Colors */
+button:hover {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Text Selection - Brand Accent */
+.select-none {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Brand Gradient Text */
+.gradient-text-brand {
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Brand Glow Effects */
+.brand-glow {
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+}
+
+.brand-glow-accent {
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
+}
+
+/* Loading Spinner - Brand Colors */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Utility Classes for Brand Colors */
+.text-brand-blue {
+  color: var(--brand-blue);
+}
+
+.text-brand-silver {
+  color: var(--brand-silver);
+}
+
+.text-brand-accent {
+  color: var(--brand-accent);
+}
+
+.bg-brand-blue {
+  background-color: var(--brand-blue);
+}
+
+.bg-brand-silver {
+  background-color: var(--brand-silver);
+}
+
+.bg-brand-accent {
+  background-color: var(--brand-accent);
+}
+
+.border-brand-blue {
+  border-color: var(--brand-blue);
+}
+
+.border-brand-silver {
+  border-color: var(--brand-silver);
+}
+
+.border-brand-accent {
+  border-color: var(--brand-accent);
+}
+
+/* Gradient Backgrounds */
+.bg-gradient-brand {
+  background: var(--gradient-brand);
+}
+
+.bg-gradient-silver {
+  background: var(--gradient-silver);
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .mobile-hidden {
+    display: none;
+  }
+}
+
